@@ -1,0 +1,5 @@
+com\example\kindergartenmanagementsystem\service\StudentService.class
+com\example\kindergartenmanagementsystem\model\Student.class
+com\example\kindergartenmanagementsystem\StudentController.class
+com\example\kindergartenmanagementsystem\App.class
+com\example\kindergartenmanagementsystem\database\DatabaseConnection.class
